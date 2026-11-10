@@ -251,7 +251,7 @@
 
     @media (min-width: 768px) {
         .se-hero {
-            min-height: 480px;
+            min-height: 400px;
             padding: 4.5rem 0;
         }
 
