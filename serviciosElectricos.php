@@ -82,7 +82,7 @@
             <!-- Card 1 -->
             <article class="se-card" role="listitem" data-servicio="instalaciones">
                 <figure class="se-card__media">
-                    <img src="https://aprende.com/wp-content/uploads/2022/10/que-es-un-panel-electrico-y-para-que-sirve.jpg"
+                    <img src="./assets/imgs/serviciosElectricos/serviciosElectricos8.jpeg"
                         alt="Instalaciones eléctricas - panel organizado" loading="lazy">
                 </figure>
                 <div class="se-card__overlay" aria-hidden="true">
@@ -98,7 +98,7 @@
             <!-- Card 2 -->
             <article class="se-card" role="listitem" data-servicio="mantenimiento">
                 <figure class="se-card__media">
-                    <img src="https://cesienergy.com/wp-content/uploads/2022/11/61SWE2LMYdL._SL1500_.jpg"
+                    <img src="./assets/imgs/serviciosElectricos/serviciosElectricos2.jpeg"
                         alt="Mantenimiento preventivo con multímetro" loading="lazy">
                 </figure>
                 <div class="se-card__overlay" aria-hidden="true">
@@ -114,7 +114,7 @@
             <!-- Card 3 -->
             <article class="se-card" role="listitem" data-servicio="reparaciones">
                 <figure class="se-card__media">
-                    <img src="https://www.sevieste.com/s/cc_images/teaserbox_2491998251.jpg?t=1610472414"
+                    <img src="./assets/imgs/serviciosElectricos/serviciosElectricos1.jpeg"
                         alt="Reparaciones y diagnóstico de sistemas eléctricos" loading="lazy">
                 </figure>
                 <div class="se-card__overlay" aria-hidden="true">
@@ -141,26 +141,26 @@
                     <div class="carousel-item active">
                         <div class="row">
                             <div class="col-12 col-md-4"><img class="d-block w-100 carousel-thumb"
-                                    src="https://www.sevieste.com/s/cc_images/teaserbox_2491998251.jpg?t=1610472414"
+                                    src="./assets/imgs/serviciosElectricos/serviciosElectricos3.jpeg"
                                     alt="Proyecto 1"></div>
                             <div class="col-12 col-md-4"><img class="d-block w-100 carousel-thumb"
-                                    src="https://www.sevieste.com/s/cc_images/teaserbox_2491998251.jpg?t=1610472414"
+                                    src="./assets/imgs/serviciosElectricos/serviciosElectricos4.jpeg"
                                     alt="Proyecto 2"></div>
                             <div class="col-12 col-md-4"><img class="d-block w-100 carousel-thumb"
-                                    src="https://www.sevieste.com/s/cc_images/teaserbox_2491998251.jpg?t=1610472414"
+                                    src="./assets/imgs/serviciosElectricos/serviciosElectricos5.jpeg"
                                     alt="Proyecto 3"></div>
                         </div>
                     </div>
                     <div class="carousel-item">
                         <div class="row">
                             <div class="col-12 col-md-4"><img class="d-block w-100 carousel-thumb"
-                                    src="https://www.sevieste.com/s/cc_images/teaserbox_2491998251.jpg?t=1610472414"
+                                    src="./assets/imgs/serviciosElectricos/serviciosElectricos6.jpeg"
                                     alt="Proyecto 4"></div>
                             <div class="col-12 col-md-4"><img class="d-block w-100 carousel-thumb"
-                                    src="https://www.sevieste.com/s/cc_images/teaserbox_2491998251.jpg?t=1610472414"
+                                    src="./assets/imgs/serviciosElectricos/serviciosElectricos7.jpeg"
                                     alt="Proyecto 5"></div>
                             <div class="col-12 col-md-4"><img class="d-block w-100 carousel-thumb"
-                                    src="https://www.sevieste.com/s/cc_images/teaserbox_2491998251.jpg?t=1610472414"
+                                    src="./assets/imgs/serviciosElectricos/serviciosElectricos9.jpeg"
                                     alt="Proyecto 5"></div>
                         </div>
                     </div>
@@ -183,17 +183,17 @@
                 <div class="carousel-inner">
                     <div class="carousel-item active">
                         <img class="d-block w-100 carousel-thumb"
-                            src="https://www.sevieste.com/s/cc_images/teaserbox_2491998251.jpg?t=1610472414"
+                            src="./assets/imgs/serviciosElectricos/serviciosElectricos1.jpeg"
                             alt="Proyecto 1">
                     </div>
                     <div class="carousel-item">
                         <img class="d-block w-100 carousel-thumb"
-                            src="https://www.sevieste.com/s/cc_images/teaserbox_2491998251.jpg?t=1610472414"
+                            src="./assets/imgs/serviciosElectricos/serviciosElectricos1.jpeg"
                             alt="Proyecto 2">
                     </div>
                     <div class="carousel-item">
                         <img class="d-block w-100 carousel-thumb"
-                            src="https://www.sevieste.com/s/cc_images/teaserbox_2491998251.jpg?t=1610472414"
+                            src="./assets/imgs/serviciosElectricos/serviciosElectricos1.jpeg"
                             alt="Proyecto 3">
                     </div>
                 </div>
@@ -227,7 +227,7 @@
         window.se_serviciosData = {
             instalaciones: {
                 titulo: 'Instalaciones Eléctricas',
-                imagen: 'https://www.sevieste.com/s/cc_images/teaserbox_2491998251.jpg?t=1610472414',
+                imagen: './assets/imgs/serviciosElectricos/serviciosElectricos1.jpeg',
                 descripcion: `Realizamos diseños y ejecuciones completas de instalaciones eléctricas en proyectos
                 residenciales, comerciales e industriales. Aplicamos normativas técnicas, selección de
                 protecciones, canalizaciones y tableros, priorizando seguridad, eficiencia energética
@@ -240,7 +240,7 @@
             },
             mantenimiento: {
                 titulo: 'Mantenimiento Preventivo',
-                imagen: 'https://www.sevieste.com/s/cc_images/teaserbox_2491998251.jpg?t=1610472414',
+                imagen: './assets/imgs/serviciosElectricos/serviciosElectricos1.jpeg',
                 descripcion: `Programas de mantenimiento preventivo que reducen fallas y maximizan la vida útil
                 de tus equipos. Incluye inspección periódica, termografía, limpieza de contactos,
                 verificación de protecciones y pruebas funcionales según frecuencia acordada.`,
@@ -252,7 +252,7 @@
             },
             reparaciones: {
                 titulo: 'Reparaciones y Diagnóstico',
-                imagen: 'https://www.sevieste.com/s/cc_images/teaserbox_2491998251.jpg?t=1610472414',
+                imagen: './assets/imgs/serviciosElectricos/serviciosElectricos1.jpeg',
                 descripcion: `Servicio de diagnóstico y reparación con equipos de ensayo profesional. Realizamos
                 análisis de falla, reemplazo o reparación de componentes y pruebas de verificación antes
                 de entregar, con recomendaciones para evitar recurrencias.`,
